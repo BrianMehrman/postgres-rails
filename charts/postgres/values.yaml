@@ -10,7 +10,7 @@ auth:
 service:
   type: NodePort
   port: 5432
-  nodePort: 5432
+  nodePort: 30432
 
 storage:
   # Used when storage.pvc.enabled is false (default for local development)

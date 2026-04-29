@@ -1,9 +1,5 @@
 apiVersion: v2
 name: redis
-description: Redis dependency chart for local development
+description: Custom Redis chart for local development
 type: application
 version: 0.1.0
-dependencies:
-  - name: redis
-    version: "~20"
-    repository: https://charts.bitnami.com/bitnami

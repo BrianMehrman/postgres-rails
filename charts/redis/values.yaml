@@ -1,9 +1,17 @@
-redis:
-  architecture: standalone
-  auth:
+image:
+  repository: redis
+  tag: "7-alpine"
+
+service:
+  type: NodePort
+  port: 6379
+  nodePort: 30379
+
+storage:
+  # Used when storage.pvc.enabled is false (default for local development)
+  hostPath: /tmp/postgres-rails/redis
+  pvc:
     enabled: false
-  master:
-    service:
-      type: NodePort
-      nodePorts:
-        redis: "6379"
+    # storageClass: "" means use the cluster's default StorageClass.
+    storageClass: ""
+    size: 512Mi

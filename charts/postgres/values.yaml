@@ -1,10 +1,21 @@
-postgresql:
-  auth:
-    username: postgres
-    password: password
-    database: postgres_rails_development
-  primary:
-    service:
-      type: NodePort
-      nodePorts:
-        postgresql: "5432"
+image:
+  repository: postgres
+  tag: "16-alpine"
+
+auth:
+  username: postgres
+  password: password
+  database: postgres_rails_development
+
+service:
+  type: NodePort
+  port: 5432
+  nodePort: 5432
+
+storage:
+  # Used when storage.pvc.enabled is false (default for local development)
+  hostPath: /tmp/postgres-rails/postgres
+  pvc:
+    enabled: false
+    storageClass: ""
+    size: 1Gi

@@ -1,0 +1,9 @@
+redis:
+  architecture: standalone
+  auth:
+    enabled: false
+  master:
+    service:
+      type: NodePort
+      nodePorts:
+        redis: "6379"

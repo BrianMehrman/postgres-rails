@@ -2,6 +2,7 @@ image:
   repository: postgres
   tag: "16-alpine"
 
+# For local development only. Use a Kubernetes Secret for any shared environment.
 auth:
   username: postgres
   password: password
@@ -17,5 +18,6 @@ storage:
   hostPath: /tmp/postgres-rails/postgres
   pvc:
     enabled: false
+    # storageClass: "" means use the cluster's default StorageClass.
     storageClass: ""
     size: 1Gi

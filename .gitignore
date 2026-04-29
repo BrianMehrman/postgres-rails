@@ -1,0 +1,2 @@
+# Helm downloaded chart dependencies
+charts/*/charts/*.tgz

@@ -1,0 +1,10 @@
+postgresql:
+  auth:
+    username: postgres
+    password: password
+    database: postgres_rails_development
+  primary:
+    service:
+      type: NodePort
+      nodePorts:
+        postgresql: "5432"

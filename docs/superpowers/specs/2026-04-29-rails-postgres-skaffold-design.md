@@ -103,7 +103,7 @@ name: postgres
 version: 0.1.0
 dependencies:
   - name: postgresql
-    version: "~16"
+    version: "~18"
     repository: https://charts.bitnami.com/bitnami
 ```
 

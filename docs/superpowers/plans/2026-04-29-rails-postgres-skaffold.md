@@ -6,7 +6,7 @@
 
 **Architecture:** Skaffold deploys Bitnami PostgreSQL and Redis Helm charts to Docker Desktop k8s, exposing both via NodePort on localhost. Rails runs locally via `rails server`, connecting to both services using ENV vars with localhost defaults.
 
-**Tech Stack:** Ruby 3.3, Rails 8, PostgreSQL (Bitnami Helm chart ~16), Redis (Bitnami Helm chart ~20), Skaffold v2, Helm 3, Docker Desktop Kubernetes, Minitest
+**Tech Stack:** Ruby 3.3, Rails 8, PostgreSQL (Bitnami Helm chart ~18), Redis (Bitnami Helm chart ~20), Skaffold v2, Helm 3, Docker Desktop Kubernetes, Minitest
 
 ---
 
@@ -268,7 +268,7 @@ type: application
 version: 0.1.0
 dependencies:
   - name: postgresql
-    version: "~16"
+    version: "~18"
     repository: https://charts.bitnami.com/bitnami
 ```
 
